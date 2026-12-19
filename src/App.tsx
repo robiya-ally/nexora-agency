@@ -309,17 +309,19 @@ function App() {
               <p style={{ color: "#aaa", minHeight: "40px" }}>
                 {project.description}
               </p>
+<a
+  href={
+    project.link && project.link !== "#"
+      ? project.link
+      : "https://www.linkedin.com/in/robiya-hasan-683a7b455/"
+  }
+  target="_blank"
+  rel="noopener noreferrer"
+  style={{ textDecoration: "none" }}
+>
+  <button style={buttonStyle}>Live Demo ↗</button>
+</a>
 
-              {project.link && project.link !== "#" && (
-                <a
-                  href={project.link}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  style={{ textDecoration: "none" }}
-                >
-                  <button style={buttonStyle}>Live Demo ↗</button>
-                </a>
-              )}
 
               {admin && (
                 <div style={{ display: "flex", gap: "10px", marginTop: "15px" }}>
